@@ -15,7 +15,8 @@
 - **换成自己的片头。** 从本地导入视频，随机播放，或给不同会话指定片头。
 
 <p align="center">
-  <a href="docs/images/scene-4.webp"><img src="docs/images/launch.webp" width="896" alt="动画节选：系统更新完成，屏幕碎裂，自由高达从星空中显现"></a>
+  <a href="docs/images/cockpit.webp"><img src="docs/images/cockpit.webp" width="49%" alt="驾驶舱自检，直至显示 SYSTEM UPDATED"></a>
+  <a href="docs/images/freedom.webp"><img src="docs/images/freedom.webp" width="49%" alt="自由高达展开双翼，星辰流线从身旁掠过"></a>
 </p>
 
 ## 安装
@@ -100,4 +101,4 @@ npm pack
 
 插件参考 [NativeDog1 / dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation)，代码采用 [BSD-3-Clause](LICENSE)。玻璃碎裂音效来自 [egomassive / Freesound](https://freesound.org/people/egomassive/sounds/536763/)（CC0）。本项目为非官方同人作品，代码许可不涵盖高达形象及第三方影音素材。
 
-[版本发布](https://github.com/lyoko-233/dsh-gundam-startup/releases) · [反馈问题](https://github.com/lyoko-233/dsh-gundam-startup/issues) · 插件 v1.4.2 · 动画 V38 · 更新于 2026-12-16 14:17（北京时间）
+[版本发布](https://github.com/lyoko-233/dsh-gundam-startup/releases) · [反馈问题](https://github.com/lyoko-233/dsh-gundam-startup/issues) · 插件 v1.4.2 · 动画 V38 · 首页演示 V2 · 更新于 2026-12-16 14:46（北京时间）
