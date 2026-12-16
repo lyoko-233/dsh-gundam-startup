@@ -1,0 +1,58 @@
+{
+  "name": "dsh-gundam-startup",
+  "version": "1.4.2",
+  "description": "自由高达的 DSH 有声开机片头，支持自定义分段、退场衔接、配色及片库。",
+  "type": "module",
+  "main": "./host.mjs",
+  "exports": {
+    ".": "./host.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "host.mjs",
+    "core.mjs",
+    "client.js",
+    "boot-cover.js",
+    "playback-chrome.css",
+    "cordis.patch.yml",
+    "assets/ZAFT-V38.mp4",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "BSD-3-Clause",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/core.test.mjs tests/host.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-session"
+      ],
+      "platform": "web"
+    },
+    "engines": {
+      "dsh": ">=0.1.5-rc.1"
+    }
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.57.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lyoko-233/dsh-gundam-startup.git"
+  }
+}

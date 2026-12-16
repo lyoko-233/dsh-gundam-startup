@@ -1,0 +1,15 @@
+[data-windows-menu], body > .dshwv-root {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+html, body {
+  app-region: no-drag !important;
+  -webkit-app-region: no-drag !important;
+}
+/* The Windows preload samples this probe and forwards its colors to Electron. */
+html[data-windows-titlebar] body > span[style*="visibility"][style*="--dsw-specific-sidebar-fill"][style*="--dsw-alias-label-primary"] {
+  background-color: transparent !important;
+  color: transparent !important;
+  transition: none !important;
+  animation: none !important;
+}
